@@ -1,0 +1,314 @@
+[
+  {
+    "category_name": "休閒鞋",
+    "product_name": "Urban Court 經典休閒鞋",
+    "description": "Urban Court 經典休閒鞋，米白色日常搭配款。",
+    "price": "1680",
+    "image_url": null,
+    "is_active": true,
+    "variants": [
+      {
+        "sku": "SS-001-39",
+        "color": "米白",
+        "size": "39",
+        "stock_qty": 20
+      },
+      {
+        "sku": "SS-001-41",
+        "color": "米白",
+        "size": "41",
+        "stock_qty": 20
+      },
+      {
+        "sku": "SS-001-43",
+        "color": "米白",
+        "size": "43",
+        "stock_qty": 20
+      }
+    ]
+  },
+  {
+    "category_name": "休閒鞋",
+    "product_name": "Canvas Day 帆布鞋",
+    "description": "Canvas Day 帆布鞋，黑色日常搭配款。",
+    "price": "1180",
+    "image_url": null,
+    "is_active": true,
+    "variants": [
+      {
+        "sku": "SS-002-39",
+        "color": "黑",
+        "size": "39",
+        "stock_qty": 20
+      },
+      {
+        "sku": "SS-002-41",
+        "color": "黑",
+        "size": "41",
+        "stock_qty": 20
+      },
+      {
+        "sku": "SS-002-43",
+        "color": "黑",
+        "size": "43",
+        "stock_qty": 20
+      }
+    ]
+  },
+  {
+    "category_name": "休閒鞋",
+    "product_name": "Retro Walk 復古鞋",
+    "description": "Retro Walk 復古鞋，灰色日常搭配款。",
+    "price": "1980",
+    "image_url": null,
+    "is_active": true,
+    "variants": [
+      {
+        "sku": "SS-003-39",
+        "color": "灰",
+        "size": "39",
+        "stock_qty": 20
+      },
+      {
+        "sku": "SS-003-41",
+        "color": "灰",
+        "size": "41",
+        "stock_qty": 20
+      },
+      {
+        "sku": "SS-003-43",
+        "color": "灰",
+        "size": "43",
+        "stock_qty": 20
+      }
+    ]
+  },
+  {
+    "category_name": "運動鞋",
+    "product_name": "Air Pace 慢跑鞋",
+    "description": "Air Pace 慢跑鞋，白色日常搭配款。",
+    "price": "2280",
+    "image_url": null,
+    "is_active": true,
+    "variants": [
+      {
+        "sku": "SS-004-39",
+        "color": "白",
+        "size": "39",
+        "stock_qty": 20
+      },
+      {
+        "sku": "SS-004-41",
+        "color": "白",
+        "size": "41",
+        "stock_qty": 20
+      },
+      {
+        "sku": "SS-004-43",
+        "color": "白",
+        "size": "43",
+        "stock_qty": 20
+      }
+    ]
+  },
+  {
+    "category_name": "運動鞋",
+    "product_name": "Trail Move 越野鞋",
+    "description": "Trail Move 越野鞋，橄欖綠色日常搭配款。",
+    "price": "2680",
+    "image_url": null,
+    "is_active": true,
+    "variants": [
+      {
+        "sku": "SS-005-39",
+        "color": "橄欖綠",
+        "size": "39",
+        "stock_qty": 20
+      },
+      {
+        "sku": "SS-005-41",
+        "color": "橄欖綠",
+        "size": "41",
+        "stock_qty": 20
+      },
+      {
+        "sku": "SS-005-43",
+        "color": "橄欖綠",
+        "size": "43",
+        "stock_qty": 20
+      }
+    ]
+  },
+  {
+    "category_name": "運動鞋",
+    "product_name": "Flex Run 輕量跑鞋",
+    "description": "Flex Run 輕量跑鞋，藍色日常搭配款。",
+    "price": "1880",
+    "image_url": null,
+    "is_active": true,
+    "variants": [
+      {
+        "sku": "SS-006-39",
+        "color": "藍",
+        "size": "39",
+        "stock_qty": 20
+      },
+      {
+        "sku": "SS-006-41",
+        "color": "藍",
+        "size": "41",
+        "stock_qty": 20
+      },
+      {
+        "sku": "SS-006-43",
+        "color": "藍",
+        "size": "43",
+        "stock_qty": 20
+      }
+    ]
+  },
+  {
+    "category_name": "服飾",
+    "product_name": "Essential 純棉短袖",
+    "description": "Essential 純棉短袖，白色日常搭配款。",
+    "price": "690",
+    "image_url": null,
+    "is_active": true,
+    "variants": [
+      {
+        "sku": "SS-007-S",
+        "color": "白",
+        "size": "S",
+        "stock_qty": 20
+      },
+      {
+        "sku": "SS-007-M",
+        "color": "白",
+        "size": "M",
+        "stock_qty": 20
+      },
+      {
+        "sku": "SS-007-L",
+        "color": "白",
+        "size": "L",
+        "stock_qty": 20
+      }
+    ]
+  },
+  {
+    "category_name": "服飾",
+    "product_name": "Daily 寬版帽T",
+    "description": "Daily 寬版帽T，灰色日常搭配款。",
+    "price": "1290",
+    "image_url": null,
+    "is_active": true,
+    "variants": [
+      {
+        "sku": "SS-008-S",
+        "color": "灰",
+        "size": "S",
+        "stock_qty": 20
+      },
+      {
+        "sku": "SS-008-M",
+        "color": "灰",
+        "size": "M",
+        "stock_qty": 20
+      },
+      {
+        "sku": "SS-008-L",
+        "color": "灰",
+        "size": "L",
+        "stock_qty": 20
+      }
+    ]
+  },
+  {
+    "category_name": "服飾",
+    "product_name": "Urban 工裝長褲",
+    "description": "Urban 工裝長褲，黑色日常搭配款。",
+    "price": "1490",
+    "image_url": null,
+    "is_active": true,
+    "variants": [
+      {
+        "sku": "SS-009-S",
+        "color": "黑",
+        "size": "S",
+        "stock_qty": 20
+      },
+      {
+        "sku": "SS-009-M",
+        "color": "黑",
+        "size": "M",
+        "stock_qty": 20
+      },
+      {
+        "sku": "SS-009-L",
+        "color": "黑",
+        "size": "L",
+        "stock_qty": 20
+      }
+    ]
+  },
+  {
+    "category_name": "服飾",
+    "product_name": "Move 運動短褲",
+    "description": "Move 運動短褲，深藍色日常搭配款。",
+    "price": "890",
+    "image_url": null,
+    "is_active": true,
+    "variants": [
+      {
+        "sku": "SS-010-S",
+        "color": "深藍",
+        "size": "S",
+        "stock_qty": 20
+      },
+      {
+        "sku": "SS-010-M",
+        "color": "深藍",
+        "size": "M",
+        "stock_qty": 20
+      },
+      {
+        "sku": "SS-010-L",
+        "color": "深藍",
+        "size": "L",
+        "stock_qty": 20
+      }
+    ]
+  },
+  {
+    "category_name": "配件",
+    "product_name": "Everyday 棒球帽",
+    "description": "Everyday 棒球帽，黑色日常搭配款。",
+    "price": "490",
+    "image_url": null,
+    "is_active": true,
+    "variants": [
+      {
+        "sku": "SS-011-ONE-SIZE",
+        "color": "黑",
+        "size": "ONE SIZE",
+        "stock_qty": 20
+      }
+    ]
+  },
+  {
+    "category_name": "配件",
+    "product_name": "City 隨身包",
+    "description": "City 隨身包，卡其色日常搭配款。",
+    "price": "790",
+    "image_url": null,
+    "is_active": true,
+    "variants": [
+      {
+        "sku": "SS-012-ONE-SIZE",
+        "color": "卡其",
+        "size": "ONE SIZE",
+        "stock_qty": 20
+      }
+    ]
+  }
+]

@@ -1,5 +1,5 @@
 
-const API_BASE = "http://localhost:8000";
+const API_BASE = "http://localhost:8000"; // 後端部署時修改此網址
 
 async function request(path, method = "GET", body, params = {}) {
     const url = new URL(API_BASE + path);
@@ -20,12 +20,13 @@ async function request(path, method = "GET", body, params = {}) {
     }
 
     const response = await fetch(url, options);
-    const data = await response.json();
+    const text = await response.text();
+    let data; try { data = text ? JSON.parse(text) : null; } catch { data = {detail: text}; }
 
     if (!response.ok) {
-        const detail = typeof data.detail === "string"
+        const detail = typeof data?.detail === "string"
             ? data.detail
-            : JSON.stringify(data.detail ?? data);
+            : JSON.stringify(data?.detail ?? data);
 
         throw new Error(`HTTP ${response.status}: ${detail}`);
     }
@@ -134,3 +135,4 @@ const API = {
     getInventoryReport: (params = {}) =>
         request("/reports/inventory", "GET", undefined, params)
 };
+
