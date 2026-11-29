@@ -13,6 +13,8 @@ cp .env.example .env
 docker compose up --build -d --wait
 ```
 
+- Frontend shop: http://localhost:5173/
+- Frontend management entry: http://localhost:5173/login.html
 - API documentation / interactive requests: http://localhost:8000/docs
 - OpenAPI specification: http://localhost:8000/openapi.json
 - Health: http://localhost:8000/health
@@ -21,10 +23,12 @@ docker compose up --build -d --wait
 
 Compose creates the schema and synthetic seed data on the **first startup of an empty volume**.
 The API waits for PostgreSQL readiness. Ports bind to localhost for the classroom demo.
-Change `API_PORT`, `DB_PORT`, or `CORS_ORIGINS` in `.env` if needed.
+Change `FRONTEND_PORT`, `API_PORT`, `DB_PORT`, or `CORS_ORIGINS` in `.env` if needed.
+The frontend container serves the HTML/CSS/JavaScript and proxies `/api/` to FastAPI inside
+Docker. Browser API requests use the frontend's origin, including when `FRONTEND_PORT` changes.
 
 ```bash
-docker compose logs -f api db
+docker compose logs -f frontend api db
 docker compose exec db psql -U demo -d shopping_demo
 docker compose down
 ```
@@ -96,5 +100,5 @@ Seed member `1` owns addresses `1` and `2`; SKUs `1`, `2`, `3` belong to product
 Some seeded orders are pending, cancelled, paid, shipped, or delivered. SKUs `55`–`60` start with
 three units to demonstrate the low-stock report. Initial RESTOCK logs establish stock baselines.
 
-The deliverable covers the backend/database assignment. A separate HTML/JavaScript frontend can use
-the documented API; Swagger UI at `/docs` provides an immediate interactive demo.
+The `frontend/` HTML/JavaScript app starts with the backend and database through Compose.
+Swagger UI at the API's `/docs` remains available for interactive requests.

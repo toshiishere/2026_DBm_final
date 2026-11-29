@@ -1,8 +1,8 @@
 
-const API_BASE = "http://localhost:8000"; // 後端部署時修改此網址
+const API_BASE = window.API_BASE ?? "/api"; // Docker uses the frontend's API proxy.
 
 async function request(path, method = "GET", body, params = {}) {
-    const url = new URL(API_BASE + path);
+    const url = new URL(API_BASE + path, window.location.href);
 
     Object.entries(params).forEach(([key, value]) => {
         if (value !== "" && value !== undefined && value !== null) {

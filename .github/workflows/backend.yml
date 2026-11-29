@@ -15,6 +15,11 @@ jobs:
         run: |
           curl --fail http://localhost:8000/health
           curl --fail http://localhost:8000/openapi.json --output /tmp/openapi.json
+      - name: Check frontend and API proxy
+        run: |
+          curl --fail http://localhost:5173/ --output /tmp/frontend.html
+          curl --fail http://localhost:5173/api/health
+          curl --fail http://localhost:5173/api/products --output /tmp/products.json
       - name: Container logs
         if: failure()
         run: docker compose logs

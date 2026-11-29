@@ -1,6 +1,8 @@
 # SOLE & STYLE — API-only handoff
 
-將網站檔案放入 frontend/。從專案根目錄執行 `python -m http.server 5173 --bind 127.0.0.1 --directory frontend`，瀏覽 http://localhost:5173/。後端依小組 README 啟動，預設 http://localhost:8000，CORS 允許 http://localhost:5173。無本機模擬資料庫，購物袋與會員編號僅存在頁面記憶體，重新整理會清除。
+從專案根目錄執行 `docker compose up --build -d --wait`，瀏覽 http://localhost:5173/。Compose 同時啟動 frontend、api、db；前端 Nginx 將 `/api/` 請求轉送到 FastAPI，因此不必另外啟動靜態伺服器。可在 `.env` 設定 `FRONTEND_PORT` 修改前端連接埠。無本機模擬資料庫，購物袋與會員編號僅存在頁面記憶體，重新整理會清除。
+
+若要使用 Python 靜態伺服器進行前端開發，可執行 `python3 -m http.server 5173 --bind 127.0.0.1 --directory frontend`，並在載入 `api.js` 前加入 `<script>window.API_BASE = "http://localhost:8000";</script>`，讓請求直接連到後端；Docker 模式不需要此設定。
 
 ## 整合驗收
 - GET /categories、/products，商品詳情與規格。
