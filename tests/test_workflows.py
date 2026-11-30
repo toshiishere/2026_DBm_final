@@ -233,7 +233,7 @@ def test_shipping_review_and_product_aggregation(client, db):
     post(client, f"/orders/{oid}/shipment", {}, expected=409)
     post(client, "/products/1/reviews", {"member_id": 1, "rating": 5}, expected=409)
     shipment = deliver(client, order)
-    assert shipment["recipient_name"] == "測試會員 1"
+    assert shipment["recipient_name"] == "Alice"
     assert "示範路" in shipment["shipping_address"]
     assert client.get(f"/orders/{oid}").json()["order_status"] == "DELIVERED"
     review = post(

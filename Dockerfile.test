@@ -4,6 +4,7 @@ COPY requirements-dev.lock ./
 RUN pip install --no-cache-dir -r requirements-dev.lock
 COPY app ./app
 COPY db ./db
+COPY data ./data
 COPY tests ./tests
 COPY pyproject.toml ./
 CMD ["python", "-m", "pytest", "-q"]

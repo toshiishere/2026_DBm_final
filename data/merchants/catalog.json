@@ -1,0 +1,571 @@
+{
+  "store_name": "SOLE & STYLE",
+  "categories": [
+    "Sneakers",
+    "Tops",
+    "Bottoms",
+    "Outerwear"
+  ],
+  "products": [
+    {
+      "category_name": "Sneakers",
+      "product_name": "Classic Sneaker",
+      "description": "合成展示商品；固定售價，沒有折扣。",
+      "price": "470.00",
+      "image_url": "/images/products/classic-sneaker.jpg",
+      "is_active": true,
+      "variants": [
+        {
+          "sku": "DEMO-001-1",
+          "color": "White",
+          "size": "40",
+          "stock_qty": 50
+        },
+        {
+          "sku": "DEMO-001-2",
+          "color": "White",
+          "size": "41",
+          "stock_qty": 50
+        },
+        {
+          "sku": "DEMO-001-3",
+          "color": "Black",
+          "size": "42",
+          "stock_qty": 50
+        }
+      ]
+    },
+    {
+      "category_name": "Sneakers",
+      "product_name": "Runner Sneaker",
+      "description": "合成展示商品；固定售價，沒有折扣。",
+      "price": "550.00",
+      "image_url": "/images/products/runner-sneaker.jpg",
+      "is_active": true,
+      "variants": [
+        {
+          "sku": "DEMO-002-1",
+          "color": "White",
+          "size": "40",
+          "stock_qty": 50
+        },
+        {
+          "sku": "DEMO-002-2",
+          "color": "White",
+          "size": "41",
+          "stock_qty": 50
+        },
+        {
+          "sku": "DEMO-002-3",
+          "color": "Black",
+          "size": "42",
+          "stock_qty": 50
+        }
+      ]
+    },
+    {
+      "category_name": "Sneakers",
+      "product_name": "Canvas Sneaker",
+      "description": "合成展示商品；固定售價，沒有折扣。",
+      "price": "630.00",
+      "image_url": "/images/products/canvas-sneaker.jpg",
+      "is_active": true,
+      "variants": [
+        {
+          "sku": "DEMO-003-1",
+          "color": "White",
+          "size": "40",
+          "stock_qty": 50
+        },
+        {
+          "sku": "DEMO-003-2",
+          "color": "White",
+          "size": "41",
+          "stock_qty": 50
+        },
+        {
+          "sku": "DEMO-003-3",
+          "color": "Black",
+          "size": "42",
+          "stock_qty": 50
+        }
+      ]
+    },
+    {
+      "category_name": "Sneakers",
+      "product_name": "Court Sneaker",
+      "description": "合成展示商品；固定售價，沒有折扣。",
+      "price": "710.00",
+      "image_url": "/images/products/court-sneaker.jpg",
+      "is_active": true,
+      "variants": [
+        {
+          "sku": "DEMO-004-1",
+          "color": "White",
+          "size": "40",
+          "stock_qty": 50
+        },
+        {
+          "sku": "DEMO-004-2",
+          "color": "White",
+          "size": "41",
+          "stock_qty": 50
+        },
+        {
+          "sku": "DEMO-004-3",
+          "color": "Black",
+          "size": "42",
+          "stock_qty": 50
+        }
+      ]
+    },
+    {
+      "category_name": "Sneakers",
+      "product_name": "Trail Sneaker",
+      "description": "合成展示商品；固定售價，沒有折扣。",
+      "price": "790.00",
+      "image_url": "/images/products/trail-sneaker.jpg",
+      "is_active": true,
+      "variants": [
+        {
+          "sku": "DEMO-005-1",
+          "color": "White",
+          "size": "40",
+          "stock_qty": 50
+        },
+        {
+          "sku": "DEMO-005-2",
+          "color": "White",
+          "size": "41",
+          "stock_qty": 50
+        },
+        {
+          "sku": "DEMO-005-3",
+          "color": "Black",
+          "size": "42",
+          "stock_qty": 50
+        }
+      ]
+    },
+    {
+      "category_name": "Tops",
+      "product_name": "Cotton Tee",
+      "description": "合成展示商品；固定售價，沒有折扣。",
+      "price": "870.00",
+      "image_url": "/images/products/cotton-tee.jpg",
+      "is_active": true,
+      "variants": [
+        {
+          "sku": "DEMO-006-1",
+          "color": "White",
+          "size": "S",
+          "stock_qty": 50
+        },
+        {
+          "sku": "DEMO-006-2",
+          "color": "White",
+          "size": "M",
+          "stock_qty": 50
+        },
+        {
+          "sku": "DEMO-006-3",
+          "color": "Black",
+          "size": "L",
+          "stock_qty": 50
+        }
+      ]
+    },
+    {
+      "category_name": "Tops",
+      "product_name": "Graphic Tee",
+      "description": "合成展示商品；固定售價，沒有折扣。",
+      "price": "950.00",
+      "image_url": "/images/products/graphic-tee.jpg",
+      "is_active": true,
+      "variants": [
+        {
+          "sku": "DEMO-007-1",
+          "color": "White",
+          "size": "S",
+          "stock_qty": 50
+        },
+        {
+          "sku": "DEMO-007-2",
+          "color": "White",
+          "size": "M",
+          "stock_qty": 50
+        },
+        {
+          "sku": "DEMO-007-3",
+          "color": "Black",
+          "size": "L",
+          "stock_qty": 50
+        }
+      ]
+    },
+    {
+      "category_name": "Tops",
+      "product_name": "Polo Shirt",
+      "description": "合成展示商品；固定售價，沒有折扣。",
+      "price": "1030.00",
+      "image_url": "/images/products/polo-shirt.jpg",
+      "is_active": true,
+      "variants": [
+        {
+          "sku": "DEMO-008-1",
+          "color": "White",
+          "size": "S",
+          "stock_qty": 50
+        },
+        {
+          "sku": "DEMO-008-2",
+          "color": "White",
+          "size": "M",
+          "stock_qty": 50
+        },
+        {
+          "sku": "DEMO-008-3",
+          "color": "Black",
+          "size": "L",
+          "stock_qty": 50
+        }
+      ]
+    },
+    {
+      "category_name": "Tops",
+      "product_name": "Linen Shirt",
+      "description": "合成展示商品；固定售價，沒有折扣。",
+      "price": "1110.00",
+      "image_url": "/images/products/linen-shirt.jpg",
+      "is_active": true,
+      "variants": [
+        {
+          "sku": "DEMO-009-1",
+          "color": "White",
+          "size": "S",
+          "stock_qty": 50
+        },
+        {
+          "sku": "DEMO-009-2",
+          "color": "White",
+          "size": "M",
+          "stock_qty": 50
+        },
+        {
+          "sku": "DEMO-009-3",
+          "color": "Black",
+          "size": "L",
+          "stock_qty": 50
+        }
+      ]
+    },
+    {
+      "category_name": "Tops",
+      "product_name": "Sport Top",
+      "description": "合成展示商品；固定售價，沒有折扣。",
+      "price": "1190.00",
+      "image_url": "/images/products/sport-top.jpg",
+      "is_active": true,
+      "variants": [
+        {
+          "sku": "DEMO-010-1",
+          "color": "White",
+          "size": "S",
+          "stock_qty": 50
+        },
+        {
+          "sku": "DEMO-010-2",
+          "color": "White",
+          "size": "M",
+          "stock_qty": 50
+        },
+        {
+          "sku": "DEMO-010-3",
+          "color": "Black",
+          "size": "L",
+          "stock_qty": 50
+        }
+      ]
+    },
+    {
+      "category_name": "Bottoms",
+      "product_name": "Straight Jeans",
+      "description": "合成展示商品；固定售價，沒有折扣。",
+      "price": "1270.00",
+      "image_url": "/images/products/straight-jeans.jpg",
+      "is_active": true,
+      "variants": [
+        {
+          "sku": "DEMO-011-1",
+          "color": "White",
+          "size": "S",
+          "stock_qty": 50
+        },
+        {
+          "sku": "DEMO-011-2",
+          "color": "White",
+          "size": "M",
+          "stock_qty": 50
+        },
+        {
+          "sku": "DEMO-011-3",
+          "color": "Black",
+          "size": "L",
+          "stock_qty": 50
+        }
+      ]
+    },
+    {
+      "category_name": "Bottoms",
+      "product_name": "Chino Pants",
+      "description": "合成展示商品；固定售價，沒有折扣。",
+      "price": "1350.00",
+      "image_url": "/images/products/chino-pants.jpg",
+      "is_active": true,
+      "variants": [
+        {
+          "sku": "DEMO-012-1",
+          "color": "White",
+          "size": "S",
+          "stock_qty": 50
+        },
+        {
+          "sku": "DEMO-012-2",
+          "color": "White",
+          "size": "M",
+          "stock_qty": 50
+        },
+        {
+          "sku": "DEMO-012-3",
+          "color": "Black",
+          "size": "L",
+          "stock_qty": 50
+        }
+      ]
+    },
+    {
+      "category_name": "Bottoms",
+      "product_name": "Sport Shorts",
+      "description": "合成展示商品；固定售價，沒有折扣。",
+      "price": "1430.00",
+      "image_url": "/images/products/sport-shorts.jpg",
+      "is_active": true,
+      "variants": [
+        {
+          "sku": "DEMO-013-1",
+          "color": "White",
+          "size": "S",
+          "stock_qty": 50
+        },
+        {
+          "sku": "DEMO-013-2",
+          "color": "White",
+          "size": "M",
+          "stock_qty": 50
+        },
+        {
+          "sku": "DEMO-013-3",
+          "color": "Black",
+          "size": "L",
+          "stock_qty": 50
+        }
+      ]
+    },
+    {
+      "category_name": "Bottoms",
+      "product_name": "Cargo Pants",
+      "description": "合成展示商品；固定售價，沒有折扣。",
+      "price": "1510.00",
+      "image_url": "/images/products/cargo-pants.jpg",
+      "is_active": true,
+      "variants": [
+        {
+          "sku": "DEMO-014-1",
+          "color": "White",
+          "size": "S",
+          "stock_qty": 50
+        },
+        {
+          "sku": "DEMO-014-2",
+          "color": "White",
+          "size": "M",
+          "stock_qty": 50
+        },
+        {
+          "sku": "DEMO-014-3",
+          "color": "Black",
+          "size": "L",
+          "stock_qty": 50
+        }
+      ]
+    },
+    {
+      "category_name": "Bottoms",
+      "product_name": "Midi Skirt",
+      "description": "合成展示商品；固定售價，沒有折扣。",
+      "price": "1590.00",
+      "image_url": "/images/products/midi-skirt.jpg",
+      "is_active": true,
+      "variants": [
+        {
+          "sku": "DEMO-015-1",
+          "color": "White",
+          "size": "S",
+          "stock_qty": 50
+        },
+        {
+          "sku": "DEMO-015-2",
+          "color": "White",
+          "size": "M",
+          "stock_qty": 50
+        },
+        {
+          "sku": "DEMO-015-3",
+          "color": "Black",
+          "size": "L",
+          "stock_qty": 50
+        }
+      ]
+    },
+    {
+      "category_name": "Outerwear",
+      "product_name": "Denim Jacket",
+      "description": "合成展示商品；固定售價，沒有折扣。",
+      "price": "1670.00",
+      "image_url": "/images/products/denim-jacket.jpg",
+      "is_active": true,
+      "variants": [
+        {
+          "sku": "DEMO-016-1",
+          "color": "White",
+          "size": "S",
+          "stock_qty": 50
+        },
+        {
+          "sku": "DEMO-016-2",
+          "color": "White",
+          "size": "M",
+          "stock_qty": 50
+        },
+        {
+          "sku": "DEMO-016-3",
+          "color": "Black",
+          "size": "L",
+          "stock_qty": 50
+        }
+      ]
+    },
+    {
+      "category_name": "Outerwear",
+      "product_name": "Windbreaker",
+      "description": "合成展示商品；固定售價，沒有折扣。",
+      "price": "1750.00",
+      "image_url": "/images/products/windbreaker.jpg",
+      "is_active": true,
+      "variants": [
+        {
+          "sku": "DEMO-017-1",
+          "color": "White",
+          "size": "S",
+          "stock_qty": 50
+        },
+        {
+          "sku": "DEMO-017-2",
+          "color": "White",
+          "size": "M",
+          "stock_qty": 50
+        },
+        {
+          "sku": "DEMO-017-3",
+          "color": "Black",
+          "size": "L",
+          "stock_qty": 50
+        }
+      ]
+    },
+    {
+      "category_name": "Outerwear",
+      "product_name": "Hoodie",
+      "description": "合成展示商品；固定售價，沒有折扣。",
+      "price": "1830.00",
+      "image_url": "/images/products/hoodie.jpg",
+      "is_active": true,
+      "variants": [
+        {
+          "sku": "DEMO-018-1",
+          "color": "White",
+          "size": "S",
+          "stock_qty": 50
+        },
+        {
+          "sku": "DEMO-018-2",
+          "color": "White",
+          "size": "M",
+          "stock_qty": 50
+        },
+        {
+          "sku": "DEMO-018-3",
+          "color": "Black",
+          "size": "L",
+          "stock_qty": 50
+        }
+      ]
+    },
+    {
+      "category_name": "Outerwear",
+      "product_name": "Cardigan",
+      "description": "合成展示商品；固定售價，沒有折扣。",
+      "price": "1910.00",
+      "image_url": "/images/products/cardigan.jpg",
+      "is_active": true,
+      "variants": [
+        {
+          "sku": "DEMO-019-1",
+          "color": "White",
+          "size": "S",
+          "stock_qty": 3
+        },
+        {
+          "sku": "DEMO-019-2",
+          "color": "White",
+          "size": "M",
+          "stock_qty": 3
+        },
+        {
+          "sku": "DEMO-019-3",
+          "color": "Black",
+          "size": "L",
+          "stock_qty": 3
+        }
+      ]
+    },
+    {
+      "category_name": "Outerwear",
+      "product_name": "Light Coat",
+      "description": "合成展示商品；固定售價，沒有折扣。",
+      "price": "1990.00",
+      "image_url": "/images/products/light-coat.jpg",
+      "is_active": true,
+      "variants": [
+        {
+          "sku": "DEMO-020-1",
+          "color": "White",
+          "size": "S",
+          "stock_qty": 3
+        },
+        {
+          "sku": "DEMO-020-2",
+          "color": "White",
+          "size": "M",
+          "stock_qty": 3
+        },
+        {
+          "sku": "DEMO-020-3",
+          "color": "Black",
+          "size": "L",
+          "stock_qty": 3
+        }
+      ]
+    }
+  ]
+}

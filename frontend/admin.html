@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<script>if(sessionStorage.getItem("sole-admin-v6")!=="yes")location.replace("login.html");</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOLE & STYLE | 電商管理系統</title>
+    <link rel="stylesheet" href="style.css?v=7">
+</head>
+
+<body>
+
+<aside class="sidebar">
+    <h2>SOLE & STYLE</h2>
+    <p>SHOES & APPAREL</p>
+
+    <div class="menu-title">管理系統</div>
+
+    <nav>
+        <button onclick="showPage('home')">首頁總覽</button>
+        <button onclick="showPage('members')">會員管理</button>
+        <button onclick="showPage('categories')">商品分類</button>
+        <button onclick="showPage('products')">商品管理</button>
+        <button onclick="showPage('orders')">訂單管理</button>
+        <button onclick="showPage('shipping')">物流管理</button>
+        <button onclick="showPage('reviews')">商品評價</button>
+        <button onclick="showPage('inventory')">庫存管理</button>
+        <button onclick="showPage('reports')">統計報表</button>
+    </nav>
+
+    <a href="index.html" style="color:white">前往購物網站</a><br><button onclick="sessionStorage.removeItem('sole-admin-v6');location.replace('login.html')">登出管理員</button><footer>SOLE & STYLE V9</footer>
+</aside>
+
+<main class="main">
+
+    <header>
+        <div>
+            <p class="subtitle">DATABASE MANAGEMENT SYSTEM</p>
+            <h1 id="page-title">電商管理系統</h1>
+        </div>
+
+        <button id="api-status" onclick="checkConnection()">
+            測試 API 連線
+        </button>
+    </header>
+
+    <section id="content"></section>
+
+    <section class="card result-panel" hidden>
+        <h2>API 執行結果</h2>
+        <p id="request-info">尚未執行請求</p>
+        <div id="result-table"></div>
+        <details open>
+            <summary>JSON Response</summary>
+            <pre id="result">等待操作...</pre>
+        </details>
+    </section>
+
+</main>
+
+<script src="api.js?v=8"></script>
+<script src="app.js?v=9"></script>
+
+</body>
+</html>
