@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "customers": "users/customers.json",
+  "catalog": "merchants/catalog.json",
+  "orders": "users/orders.json"
+}

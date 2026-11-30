@@ -2,7 +2,7 @@
 
 Containerized backend and database for the [project proposal](shoes_clothing_final_demo_proposal_v2.md).
 FastAPI + psycopg 3 + PostgreSQL 17; exactly 11 application tables. No login, tokens, or roles.
-The frontend can choose a `member_id` and call the API directly.
+The frontend customer dropdown loads existing members from the API and uses the selected `member_id`.
 
 ## Start with Docker
 
@@ -21,14 +21,15 @@ docker compose up --build -d --wait
 - PostgreSQL: `localhost:5432`, database `shopping_demo`, user `demo`, password from `.env`.
 - Default frontend CORS origins: `http://localhost:5173` and `http://localhost:3000`.
 
-Compose creates the schema and synthetic seed data on the **first startup of an empty volume**.
-The API waits for PostgreSQL readiness. Ports bind to localhost for the classroom demo.
+PostgreSQL creates the schema on the **first startup of an empty volume**. The `seed` service then
+imports JSON from `data/` in one transaction; the API waits for it to succeed. Existing application
+data causes the import to be skipped, so restarts do not duplicate orders or reset stock. Ports bind to localhost for the classroom demo.
 Change `FRONTEND_PORT`, `API_PORT`, `DB_PORT`, or `CORS_ORIGINS` in `.env` if needed.
 The frontend container serves the HTML/CSS/JavaScript and proxies `/api/` to FastAPI inside
 Docker. Browser API requests use the frontend's origin, including when `FRONTEND_PORT` changes.
 
 ```bash
-docker compose logs -f frontend api db
+docker compose logs -f frontend api seed db
 docker compose exec db psql -U demo -d shopping_demo
 docker compose down
 ```
@@ -40,9 +41,9 @@ docker compose down -v
 docker compose up --build -d --wait
 ```
 
-Editing SQL files does not modify an existing database volume. This initial implementation uses ordered
-bootstrap SQL files rather than a migration framework. For later schema changes, add explicit migrations
-or reset only disposable demo data. If initialization fails, inspect the database logs before resetting.
+Editing schema SQL or data JSON does not modify an existing database volume. This implementation
+uses a schema bootstrap and JSON importer rather than a migration framework. For later schema changes,
+add explicit migrations or reset only disposable demo data. If initialization fails, inspect the database logs before resetting.
 
 ## Test inside containers
 
@@ -50,7 +51,7 @@ or reset only disposable demo data. If initialization fails, inspect the databas
 docker compose --profile test run --build --rm test
 ```
 
-The tests create a randomly named PostgreSQL schema per test, load schema and seeds, then drop only
+The tests create a randomly named PostgreSQL schema per test, load the schema and JSON through the startup importer, then drop only
 that test schema. They do not erase the existing demo tables. The database user needs schema creation
 permission. Tests cover the proposal's acceptance cases, multi-item rollback, deferred constraint
 errors, a race for the last unit, and payment racing with cancellation.
@@ -92,8 +93,11 @@ uv export --no-hashes --no-emit-project -o requirements-dev.lock
 - `app/main.py`: API routes and transaction orchestration.
 - `app/models.py`: request validation.
 - `db/001_schema.sql`: tables, indexes, views, triggers, and constraints.
-- `db/002_seed.sql`: 12 members, 24 addresses, 4 categories, 20 products, 60 SKUs, 40 orders,
+- [`data/`](data/README.md): all initial customers, addresses, orders/payments, and single-store catalog.
+  `app/seed.py` imports `data/manifest.json` and its JSON datasets on empty-database startup.
+  Includes 12 members, 24 addresses, 4 categories, 20 products, 60 SKUs, 40 orders,
   plus failed/successful payments, shipments, reviews, and inventory logs.
+- `data/images/` and `data/image_sources.json`: locally served product photos and source credits.
 - `tests/`: real PostgreSQL integration and concurrency tests.
 
 Seed member `1` owns addresses `1` and `2`; SKUs `1`, `2`, `3` belong to product `1`.

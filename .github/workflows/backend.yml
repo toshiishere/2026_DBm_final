@@ -20,6 +20,7 @@ jobs:
           curl --fail http://localhost:5173/ --output /tmp/frontend.html
           curl --fail http://localhost:5173/api/health
           curl --fail http://localhost:5173/api/products --output /tmp/products.json
+          curl --fail http://localhost:5173/images/products/classic-sneaker.jpg --output /tmp/product.jpg
       - name: Container logs
         if: failure()
         run: docker compose logs

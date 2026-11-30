@@ -28,7 +28,10 @@ async function request(path, method = "GET", body, params = {}) {
             ? data.detail
             : JSON.stringify(data?.detail ?? data);
 
-        throw new Error(`HTTP ${response.status}: ${detail}`);
+        const error = new Error(`HTTP ${response.status}: ${detail}`);
+        error.status = response.status;
+        error.path = path;
+        throw error;
     }
 
     return data;

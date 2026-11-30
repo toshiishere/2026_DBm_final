@@ -10,10 +10,11 @@ from psycopg.rows import dict_row
 
 from app.db import get_db
 from app.main import app
+from app.seed import import_initial_data
 
 
 @pytest.fixture
-def database():
+def empty_database():
     dsn = os.getenv("TEST_DATABASE_URL")
     if not dsn:
         pytest.fail("Set TEST_DATABASE_URL to a disposable PostgreSQL database (see README)")
@@ -28,11 +29,17 @@ def database():
     try:
         with connect() as conn:
             conn.execute(Path("db/001_schema.sql").read_text())
-            conn.execute(Path("db/002_seed.sql").read_text())
         yield connect
     finally:
         with psycopg.connect(dsn, autocommit=True) as admin:
             admin.execute(sql.SQL("DROP SCHEMA {} CASCADE").format(sql.Identifier(schema)))
+
+
+@pytest.fixture
+def database(empty_database):
+    with empty_database() as conn:
+        import_initial_data(conn, Path("data"))
+    return empty_database
 
 
 @pytest.fixture

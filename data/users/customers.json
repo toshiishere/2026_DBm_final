@@ -1,0 +1,338 @@
+[
+  {
+    "key": "alice",
+    "member_name": "Alice",
+    "email": "member1@example.test",
+    "phone": "0900000001",
+    "addresses": [
+      {
+        "key": "alice-1",
+        "recipient_name": "Alice",
+        "phone": "0900000001",
+        "postal_code": "100",
+        "city": "臺北市",
+        "district": "中正區",
+        "street_address": "示範路 1 號 1 樓",
+        "is_default": true
+      },
+      {
+        "key": "alice-2",
+        "recipient_name": "Alice",
+        "phone": "0900000001",
+        "postal_code": "100",
+        "city": "臺北市",
+        "district": "中正區",
+        "street_address": "示範路 1 號 2 樓",
+        "is_default": false
+      }
+    ]
+  },
+  {
+    "key": "bob",
+    "member_name": "Bob",
+    "email": "member2@example.test",
+    "phone": "0900000002",
+    "addresses": [
+      {
+        "key": "bob-1",
+        "recipient_name": "Bob",
+        "phone": "0900000002",
+        "postal_code": "100",
+        "city": "臺北市",
+        "district": "中正區",
+        "street_address": "示範路 2 號 1 樓",
+        "is_default": true
+      },
+      {
+        "key": "bob-2",
+        "recipient_name": "Bob",
+        "phone": "0900000002",
+        "postal_code": "100",
+        "city": "臺北市",
+        "district": "中正區",
+        "street_address": "示範路 2 號 2 樓",
+        "is_default": false
+      }
+    ]
+  },
+  {
+    "key": "claire",
+    "member_name": "Claire",
+    "email": "member3@example.test",
+    "phone": "0900000003",
+    "addresses": [
+      {
+        "key": "claire-1",
+        "recipient_name": "Claire",
+        "phone": "0900000003",
+        "postal_code": "100",
+        "city": "臺北市",
+        "district": "中正區",
+        "street_address": "示範路 3 號 1 樓",
+        "is_default": true
+      },
+      {
+        "key": "claire-2",
+        "recipient_name": "Claire",
+        "phone": "0900000003",
+        "postal_code": "100",
+        "city": "臺北市",
+        "district": "中正區",
+        "street_address": "示範路 3 號 2 樓",
+        "is_default": false
+      }
+    ]
+  },
+  {
+    "key": "david",
+    "member_name": "David",
+    "email": "member4@example.test",
+    "phone": "0900000004",
+    "addresses": [
+      {
+        "key": "david-1",
+        "recipient_name": "David",
+        "phone": "0900000004",
+        "postal_code": "100",
+        "city": "臺北市",
+        "district": "中正區",
+        "street_address": "示範路 4 號 1 樓",
+        "is_default": true
+      },
+      {
+        "key": "david-2",
+        "recipient_name": "David",
+        "phone": "0900000004",
+        "postal_code": "100",
+        "city": "臺北市",
+        "district": "中正區",
+        "street_address": "示範路 4 號 2 樓",
+        "is_default": false
+      }
+    ]
+  },
+  {
+    "key": "emma",
+    "member_name": "Emma",
+    "email": "member5@example.test",
+    "phone": "0900000005",
+    "addresses": [
+      {
+        "key": "emma-1",
+        "recipient_name": "Emma",
+        "phone": "0900000005",
+        "postal_code": "100",
+        "city": "臺北市",
+        "district": "中正區",
+        "street_address": "示範路 5 號 1 樓",
+        "is_default": true
+      },
+      {
+        "key": "emma-2",
+        "recipient_name": "Emma",
+        "phone": "0900000005",
+        "postal_code": "100",
+        "city": "臺北市",
+        "district": "中正區",
+        "street_address": "示範路 5 號 2 樓",
+        "is_default": false
+      }
+    ]
+  },
+  {
+    "key": "frank",
+    "member_name": "Frank",
+    "email": "member6@example.test",
+    "phone": "0900000006",
+    "addresses": [
+      {
+        "key": "frank-1",
+        "recipient_name": "Frank",
+        "phone": "0900000006",
+        "postal_code": "100",
+        "city": "臺北市",
+        "district": "中正區",
+        "street_address": "示範路 6 號 1 樓",
+        "is_default": true
+      },
+      {
+        "key": "frank-2",
+        "recipient_name": "Frank",
+        "phone": "0900000006",
+        "postal_code": "100",
+        "city": "臺北市",
+        "district": "中正區",
+        "street_address": "示範路 6 號 2 樓",
+        "is_default": false
+      }
+    ]
+  },
+  {
+    "key": "grace",
+    "member_name": "Grace",
+    "email": "member7@example.test",
+    "phone": "0900000007",
+    "addresses": [
+      {
+        "key": "grace-1",
+        "recipient_name": "Grace",
+        "phone": "0900000007",
+        "postal_code": "100",
+        "city": "臺北市",
+        "district": "中正區",
+        "street_address": "示範路 7 號 1 樓",
+        "is_default": true
+      },
+      {
+        "key": "grace-2",
+        "recipient_name": "Grace",
+        "phone": "0900000007",
+        "postal_code": "100",
+        "city": "臺北市",
+        "district": "中正區",
+        "street_address": "示範路 7 號 2 樓",
+        "is_default": false
+      }
+    ]
+  },
+  {
+    "key": "henry",
+    "member_name": "Henry",
+    "email": "member8@example.test",
+    "phone": "0900000008",
+    "addresses": [
+      {
+        "key": "henry-1",
+        "recipient_name": "Henry",
+        "phone": "0900000008",
+        "postal_code": "100",
+        "city": "臺北市",
+        "district": "中正區",
+        "street_address": "示範路 8 號 1 樓",
+        "is_default": true
+      },
+      {
+        "key": "henry-2",
+        "recipient_name": "Henry",
+        "phone": "0900000008",
+        "postal_code": "100",
+        "city": "臺北市",
+        "district": "中正區",
+        "street_address": "示範路 8 號 2 樓",
+        "is_default": false
+      }
+    ]
+  },
+  {
+    "key": "iris",
+    "member_name": "Iris",
+    "email": "member9@example.test",
+    "phone": "0900000009",
+    "addresses": [
+      {
+        "key": "iris-1",
+        "recipient_name": "Iris",
+        "phone": "0900000009",
+        "postal_code": "100",
+        "city": "臺北市",
+        "district": "中正區",
+        "street_address": "示範路 9 號 1 樓",
+        "is_default": true
+      },
+      {
+        "key": "iris-2",
+        "recipient_name": "Iris",
+        "phone": "0900000009",
+        "postal_code": "100",
+        "city": "臺北市",
+        "district": "中正區",
+        "street_address": "示範路 9 號 2 樓",
+        "is_default": false
+      }
+    ]
+  },
+  {
+    "key": "jack",
+    "member_name": "Jack",
+    "email": "member10@example.test",
+    "phone": "0900000010",
+    "addresses": [
+      {
+        "key": "jack-1",
+        "recipient_name": "Jack",
+        "phone": "0900000010",
+        "postal_code": "100",
+        "city": "臺北市",
+        "district": "中正區",
+        "street_address": "示範路 10 號 1 樓",
+        "is_default": true
+      },
+      {
+        "key": "jack-2",
+        "recipient_name": "Jack",
+        "phone": "0900000010",
+        "postal_code": "100",
+        "city": "臺北市",
+        "district": "中正區",
+        "street_address": "示範路 10 號 2 樓",
+        "is_default": false
+      }
+    ]
+  },
+  {
+    "key": "kate",
+    "member_name": "Kate",
+    "email": "member11@example.test",
+    "phone": "0900000011",
+    "addresses": [
+      {
+        "key": "kate-1",
+        "recipient_name": "Kate",
+        "phone": "0900000011",
+        "postal_code": "100",
+        "city": "臺北市",
+        "district": "中正區",
+        "street_address": "示範路 11 號 1 樓",
+        "is_default": true
+      },
+      {
+        "key": "kate-2",
+        "recipient_name": "Kate",
+        "phone": "0900000011",
+        "postal_code": "100",
+        "city": "臺北市",
+        "district": "中正區",
+        "street_address": "示範路 11 號 2 樓",
+        "is_default": false
+      }
+    ]
+  },
+  {
+    "key": "liam",
+    "member_name": "Liam",
+    "email": "member12@example.test",
+    "phone": "0900000012",
+    "addresses": [
+      {
+        "key": "liam-1",
+        "recipient_name": "Liam",
+        "phone": "0900000012",
+        "postal_code": "100",
+        "city": "臺北市",
+        "district": "中正區",
+        "street_address": "示範路 12 號 1 樓",
+        "is_default": true
+      },
+      {
+        "key": "liam-2",
+        "recipient_name": "Liam",
+        "phone": "0900000012",
+        "postal_code": "100",
+        "city": "臺北市",
+        "district": "中正區",
+        "street_address": "示範路 12 號 2 樓",
+        "is_default": false
+      }
+    ]
+  }
+]
